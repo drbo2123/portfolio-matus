@@ -11,4 +11,4 @@ Otvor `index.html` v prehliadači.
 - Skontroluj e-mail uvedený v sekcii Kontakt; zobrazuje sa na stránke aj v HTML zdrojovom kóde.
 - Doplň alebo uprav svoje predstavenie, služby a lokalitu.
 - GitHub odkazy na tri ukážky smerujú na súkromné repozitáre. Klienti ich bez oprávnenia neuvidia. Pred zdieľaním portfólia sprístupni vhodné projekty alebo vlož verejné demo odkazy.
-- Kontaktný formulár používa FormSubmit a odosiela správy na nastavenú e-mailovú adresu. Pri prvom odoslaní potvrď adresu v e-maile od FormSubmit. Pred zverejnením doplň zásady ochrany osobných údajov a skontroluj podmienky služby.
+- Kontakt používa odkaz `mailto:`. Po kliknutí sa návštevníkovi otvorí jeho predvolená e-mailová aplikácia; musí ju mať nastavenú, aby mohol správu odoslať.
